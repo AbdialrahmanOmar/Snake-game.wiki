@@ -35,4 +35,25 @@ Snake collides with wall | Game ends with "Game Over" msg | Game over shown | Pa
 - Collision detection works for walls and self.
 - Next steps: Add energy mechanic, improve UI, and increase game polish.
 
+Development Details And Commit History:
+
+Commit Message                   | Description                                                   | Date (month of August)
+Initial commit: Project setup    | Created project folder and initialized Git repository         | 6th August
+Add basic Pygame window          | Set up game window with fixed size and title                  | 6th
+Implement snake movement         | Added snake segments, movement logic, and arrow key controls  | 6th
+Add food spawning and eating     |Food appears randomly; snake grows when food is eaten          | 7th
+Implement snake movement         | Added snake segments, movement logic, and arrow key controls  | 7th
+Add food spawning and eating     |Food appears randomly; snake grows when food is eaten          | 8th
+Implement collision detection    | Detect collision with walls and snake itself; game over       | 8th
+Add scoring system               | Score increments each time food is eaten                      | 8th
+Implement energy mechanic        |Energy decreases over time; eating food replenishes energy     | 9th
+Update README/wiki documentation | Document game concept, features, and development stages       | 9th
+Implement collision detection    | Detect collision with walls and snake itself; game over       | 10th
+Add scoring system               | Score increments each time food is eaten                      | 11th
+Implement energy mechanic        |Energy decreases over time; eating food replenishes energy     | 11th
+Update README/wiki documentation | Document game concept, features, and development stages       | 11th
+
+
+
+
 
