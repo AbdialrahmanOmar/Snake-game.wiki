@@ -1,1 +1,1 @@
-Images are all in a branch due to links not being made on wiki and press the documentation of snake game to the right to see wiki.
+Images are all in a branch due to links not being made on wiki and press the documentation of snake game to the right to see wiki. ------------->
