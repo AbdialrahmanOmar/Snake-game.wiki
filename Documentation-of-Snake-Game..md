@@ -7,12 +7,15 @@ Welcome to the Snake-game wiki! This wiki documents the development process, gam
 - 2D gameplay in a single level
 - Snake controlled by arrow keys
 - Energy level decreases over time
-- Food items to collect and grow
-- Game over on collision with walls or self 
+- Food items to collect and grow and appears at random positions
+- Game over occurs if:
+  - Snake collides with itself
+  - Snake hits the wall
+  - Energy reaches zero 
 
 -Initial Design:
-- Single level with grid-based movement
-- Snake is represented by segments on screen
+- Single level with one rectangular playing field
+- Snake is represented by segments on screen and starts in the centre
 - Food appears randomly on the grid as soon as it's eaten
 
 -Testing:
@@ -20,3 +23,5 @@ Welcome to the Snake-game wiki! This wiki documents the development process, gam
 
 -Progress Evaluation:
 -Currently implemented basic gameplay, working on adding energy mechanics and UI.
+
+
