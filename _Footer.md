@@ -1,1 +1,1 @@
-Images are all in a branch due to links not being made on wiki and (IMPORTANT) press the 'DOCUMENTATION OF SNAKE GAME' THE WIKI I MADE. ------------->
+Images are all in a branch due to links not being made on wiki and (IMPORTANT) press the 'DOCUMENTATION OF SNAKE GAME' THE WIKI I MADE. ------------>
