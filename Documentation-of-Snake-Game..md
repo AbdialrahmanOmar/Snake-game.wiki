@@ -24,4 +24,15 @@ Welcome to the Snake-game wiki! This wiki documents the development process, gam
 -Progress Evaluation:
 -Currently implemented basic gameplay, working on adding energy mechanics and UI.
 
+Under Testing of Features:
+Test Case                | Expected Result                | Actual Result   | If it passed or failed
+Snake collides with wall | Game ends with "Game Over" msg | Game over shown | Pass
+
+-Written Evaluation of Progress
+-At the current stage:
+- Snake movement implemented.
+- Food spawning implemented.
+- Collision detection works for walls and self.
+- Next steps: Add energy mechanic, improve UI, and increase game polish.
+
 
